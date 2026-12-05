@@ -83,6 +83,3 @@ An Android app built with Kotlin, Room, and MVVM architecture.
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shami0&layout=compact" alt="Top Languages" />
 </p>
 
-<br>
-
-<p align="center"><i>"Consistency beats intensity." — currently proving it, one commit at a time.</i></p>
