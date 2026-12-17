@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3178C6&center=true&vCenter=true&width=640&lines=I+build+REST+APIs+with+TypeScript+%26+Node.js;Secure+auth+%7C+Migrations+%7C+Automated+tests;Self-taught.+Building+in+public.;Open+to+roles+in+India+and+remote)](https://github.com/Shami0)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3178C6&center=true&vCenter=true&width=640&lines=I+build+REST+APIs+with+TypeScript+%26+Node.js;Secure+auth+%7C+Migrations+%7C+Automated+tests;Building+in+public.;Open+to+roles+in+India+and+remote)](https://github.com/Shami0)
 
 <br>
 
@@ -16,7 +16,7 @@
 
 ## 👋 About Me
 
-I'm a self-taught backend developer who enjoys the unglamorous parts of software that make it reliable: authentication, database design, migrations, and tests. I'm looking for my **first full-time backend role**, open to teams in **India** and **remote/international** positions.
+I'm a backend developer who enjoys the unglamorous parts of software that make it reliable: authentication, database design, migrations, and tests. I'm looking for my **first full-time backend role**, open to teams in **India** and **remote/international** positions.
 
 | | |
 |---|---|
@@ -25,7 +25,7 @@ I'm a self-taught backend developer who enjoys the unglamorous parts of software
 | 🔭 **Currently learning** | File servers & CDNs (S3 + CloudFront) |
 | ⏭️ **Up next** | Docker, Pub/Sub architecture |
 | 📚 **Reading** | *HTTP: The Definitive Guide* · Hussein Nasser's *Fundamentals of Backend Engineering* |
-| 💬 **Ask me about** | Backend fundamentals, DSA, self-taught dev journeys |
+| 💬 **Ask me about** | Backend fundamentals and DSA |
 
 > ⚡ **Fun fact:** I paused game dev (Godot/Unity) and creative writing to go all-in on backend engineering. They'll be waiting when this chapter is done.
 
