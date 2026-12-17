@@ -1,85 +1,158 @@
-<h1 align="center">Hi, I'm Shami 👋</h1>
-<h3 align="center">Backend Developer | TypeScript • Node.js • PostgreSQL</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=Mohammed%20Sami%20Sheth&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Developer&descSize=20&descAlignY=58" alt="Header banner" />
 
-<p align="center">
-  I build REST APIs with secure authentication, database migrations, and tests — and I build in public.
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohammedsami-sheth-449462319/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:shamisheth5@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3178C6&center=true&vCenter=true&width=640&lines=I+build+REST+APIs+with+TypeScript+%26+Node.js;Secure+auth+%7C+Migrations+%7C+Automated+tests;Self-taught.+Building+in+public.;Open+to+roles+in+India+and+remote)](https://github.com/Shami0)
 
 <br>
 
-### 🚀 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammedsami-sheth-449462319/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shamisheth5@gmail.com)
+[![Boot.dev](https://img.shields.io/badge/Boot.dev-11_courses-orange?style=for-the-badge)](https://boot.dev)
 
-- 🎯 Backend developer looking for my first full-time role, open to opportunities in **India** and **remote/international** teams
-- 🛠️ I build APIs with **TypeScript, Node.js, Express/Fastify, PostgreSQL, and Drizzle ORM**, including JWT auth with refresh tokens and automated tests
-- ✅ Completed **11 courses** on [Boot.dev](https://boot.dev): Python, JavaScript, TypeScript, Git, Linux, Data Structures & Algorithms, SQL, OOP, Functional Programming, HTTP Clients, and HTTP Servers
-- 🔭 Currently working on **File Servers & CDNs with S3 and CloudFront** — up next: **Docker** and **Pub/Sub Architecture**
-- 📚 Reading *HTTP: The Definitive Guide* and working through Hussein Nasser's **Fundamentals of Backend Engineering**
-- 💬 Ask me about backend fundamentals, DSA, or self-taught dev journeys
-- ⚡ Fun fact: I paused game dev (Godot/Unity) and creative writing to go all-in on backend engineering. They're waiting for me when this chapter's done
+</div>
 
-<br>
+---
 
-### 📌 Featured Projects
+## 👋 About Me
 
-**[Social Posts REST API](https://github.com/Shami0/poo)**
-An Express + TypeScript API with 13 endpoints for short public posts: user accounts, login with access and refresh tokens, a 140-character limit with word filtering, request metrics, and a Vitest test suite.
-`Express` `TypeScript` `PostgreSQL` `Drizzle ORM` `Vitest`
+I'm a self-taught backend developer who enjoys the unglamorous parts of software that make it reliable: authentication, database design, migrations, and tests. I'm looking for my **first full-time backend role**, open to teams in **India** and **remote/international** positions.
 
-**[Life Experience Tracker API](https://github.com/Shami0/life-exp)** *(in progress)*
-A modular-monolith backend for daily tasks with a GitHub-style history. Tasks are separated from per-date occurrences so past days stay frozen. Includes Argon2 password hashing, rotating refresh tokens, recurring tasks, and timezone-aware dates.
-`Fastify` `TypeScript` `PostgreSQL` `Drizzle ORM` `Zod` `Docker`
+| | |
+|---|---|
+| 🛠️ **Building with** | TypeScript, Node.js, Express / Fastify, PostgreSQL, Drizzle ORM |
+| 🔐 **Focus areas** | JWT auth with refresh tokens, schema design, automated testing |
+| 🔭 **Currently learning** | File servers & CDNs (S3 + CloudFront) |
+| ⏭️ **Up next** | Docker, Pub/Sub architecture |
+| 📚 **Reading** | *HTTP: The Definitive Guide* · Hussein Nasser's *Fundamentals of Backend Engineering* |
+| 💬 **Ask me about** | Backend fundamentals, DSA, self-taught dev journeys |
 
-**LifeStack**
-An Android app built with Kotlin, Room, and MVVM architecture.
-<!-- Add your LifeStack repo link here once it's public: [View Repo →](https://github.com/Shami0/REPO-NAME) -->
+> ⚡ **Fun fact:** I paused game dev (Godot/Unity) and creative writing to go all-in on backend engineering. They'll be waiting when this chapter is done.
 
-<br>
+---
 
-### 🧰 Tech Stack
+## 📌 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💬 [Social Posts REST API](https://github.com/Shami0/poo)
+
+An Express + TypeScript API for short public posts.
+
+- 13 endpoints covering users, auth, and posts
+- Login with **access + refresh tokens**
+- 140-character limit with **word filtering**
+- Request metrics
+- **Vitest** test suite
+
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Drizzle](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 📅 [Life Experience Tracker API](https://github.com/Shami0/life-exp) 🚧
+
+A modular-monolith backend for daily tasks with a GitHub-style history.
+
+- Tasks separated from per-date occurrences, so **past days stay frozen**
+- **Argon2** password hashing
+- **Rotating refresh tokens**
+- Recurring tasks and timezone-aware dates
+- Schema validation with Zod
+
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📱 LifeStack
+
+An Android app built with **Kotlin**, **Room**, and **MVVM** architecture.
+
+<!-- Add your LifeStack repo link once it's public: [View repo →](https://github.com/Shami0/REPO-NAME) -->
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧰 Tech Stack
+
+<div align="center">
 
 **Languages**
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+<img src="https://skillicons.dev/icons?i=ts,js,py,kotlin,c" alt="Languages" />
 
 **Backend & Databases**
 
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
-![Fastify](https://img.shields.io/badge/-Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Drizzle](https://img.shields.io/badge/-Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastify,postgres" alt="Backend" />
+<img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
 
 **Tools**
 
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vitest](https://img.shields.io/badge/-Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Obsidian](https://img.shields.io/badge/-Obsidian-483699?style=flat-square&logo=obsidian&logoColor=white)
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,vitest,obsidian" alt="Tools" />
 
+</div>
+
+---
+
+## 🎓 Learning Path
+
+<details>
+<summary><b>✅ Completed on Boot.dev (11 courses)</b></summary>
 <br>
 
-### 📈 GitHub Stats
+Python · JavaScript · TypeScript · Git · Linux · Data Structures & Algorithms · SQL · Object-Oriented Programming · Functional Programming · HTTP Clients · HTTP Servers
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shami0&show_icons=true&theme=default" alt="GitHub Stats" height="165"/>
-  <img src="https://streak-stats.demolab.com/?user=Shami0" alt="GitHub Streak" height="165"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shami0&layout=compact" alt="Top Languages" />
-</p>
+</details>
 
+<details>
+<summary><b>🔭 In progress and up next</b></summary>
+<br>
+
+- **Now:** File Servers & CDNs with S3 and CloudFront
+- **Next:** Docker, Pub/Sub Architecture
+
+</details>
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Shami0&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+<img height="170" src="https://streak-stats.demolab.com/?user=Shami0&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shami0&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm happy to chat about backend roles, code reviews, or learning in public.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammedsami-sheth-449462319/)
+[![Email](https://img.shields.io/badge/Send_an_email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shamisheth5@gmail.com)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=100&section=footer" alt="Footer" />
+
+</div>
